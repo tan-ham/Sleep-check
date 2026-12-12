@@ -81,6 +81,7 @@ function font_ve_bdo() {
 }
 
 function ve_bdo(x,y) {
+  xoa_bdo();
   bdo.fillText(`•`,(bieu_do.width/2)+x,(bieu_do.height/2)+ y);
 }
 

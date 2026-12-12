@@ -8,29 +8,30 @@
   </head>
   <body>
     <header>
-      <h1>Ước lượng thời điểm thức</h1>
+      <h1 data-i18n="tieude">Ước Lượng Thời Điểm Thức</h1>
     </header>
     <main class="khung-chinh">
+      <div><button data-i18n="ngonngu" id = "nut-ngon-ngu" onclick="doiNgonNgu()">🇻🇳Tiếng Việt</button></div>
       <div class="nen">
         <div class="khung-nhap">
           <div class="o-nhap">
-            <label for="H">Giờ:</label>
+            <label data-i18n="gio" for="H">Giờ:</label>
             <input type="Number" id="H" value="21" min="0" max="23">
           </div>
           <div class="o-nhap">
-            <label for="M">Phút:</label>
+            <label data-i18n="phut" for="M">Phút:</label>
             <input type="Number" id="M" value="00" min="0" max="59">
           </div>
           <div class="o-nhap">
-            <label for="Chuki">Độ dài mỗi chu kì:</label>
+            <label data-i18n="chuki" for="Chuki">Độ dài mỗi chu kì ngủ:</label>
             <input type="Number" id="Chuki" value="90">
           </div>
           <div class="o-nhap">
-            <label for="Vaogiac">Thời gian vào giấc:</label>
+            <label data-i18n="thoigianvaogiac" for="Vaogiac">Thời gian vào giấc:</label>
             <input type="Number" id="Vaogiac" value="0">
           </div>
           <div class="o-nhap to-nhat">
-            <label for="N">Số chu kì:</label>
+            <label data-i18n="sochuki" for="N">Số chu kì:</label>
             <input type="Number" id="N" value="5">
           </div>
         </div>
@@ -46,16 +47,13 @@
     <canvas id="lop-phu-crt" aria-hidden="true"></canvas>
     <script src="draw.js"></script>
     <script src="solving.js"></script>
+    <script src="lang.js"></script>
   </body>
   <footer>
-    <p>° Cuối trang<br>∆ Ước lượng thời điểm thức
+    <p data-i18n="giaithich">
+    Một chu kì ngủ là khoảng 90 phút, 
+chương trình này dùng để ước lượng thời điểm thức hợp lí, vào cuối mỗi chu kì ngủ,
+dựa theo thời điểm ngủ
     </p>
   </footer>
 </html>
-
-
-
-
-
-
-

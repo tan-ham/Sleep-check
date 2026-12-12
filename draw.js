@@ -64,11 +64,13 @@ function font_inralist() {
 }
 
 function inralist(i,h,m,x,y){
-  ctx.fillText(`Chu kỳ ${i}: ${h}:${m<10 ? '0' : ''}${m}`,x,y);
+  const t = tuDien[ngonnguhientai];
+  ctx.fillText(`${t.canva_chuki} ${i}: ${h}:${m<10 ? '0' : ''}${m}`,x,y);
 }
 
 function inraTong(T,x,y) {
-  ctx.fillText(`Tổng: ${(T-(T%60))/60} giờ ${(T%60)<10 ? '0' : ''}${T%60} phút`,x,y);
+  const u = tuDien[ngonnguhientai];
+  ctx.fillText(`${u.canva_tong} ${(T-(T%60))/60} ${u.canva_gio} ${(T%60)<10 ? '0' : ''}${T%60} ${u.canva_phut}`,x,y);
 }
 
 function font_ve_bdo() {

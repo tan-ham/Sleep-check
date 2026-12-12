@@ -3,6 +3,7 @@ const StartOx = 20;
 const WAIT_list = 32;
 const WAIT_bdo = 0;
 const waitAsed = 500
+const WAIT_loading = 100;
 const nut = document.querySelector(".kich-hoat");
 
 function run() {
@@ -71,7 +72,3 @@ function Uocluong() {
   T -= N
   inraTong(T,x,y);
 }
-
-
-
-

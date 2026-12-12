@@ -27,11 +27,15 @@ function run() {
   const dem_bdo = setInterval(() => {
     if(d===101){
       clearInterval(dem_bdo);
-      xoa_bdo();
       font_ve_bdo();
-      for(let x= -10;x<= 10; x++){
-        ve_bdo(x,Math.sqrt(100-(x**2)));
-      }
+      let R = 30, goc = 0;
+      const loading_cout = setInterval(() => {
+        rad = (goc * Math.PI) / 180;
+        x = Math.sin(rad) * R;
+        y = Math.cos(rad) * R;
+        ve_bdo(x,y);
+        goc = (goc + 10) % 360;
+        },1000/ WAIT_loading);
     }
     else {
       loading_bdo(d);

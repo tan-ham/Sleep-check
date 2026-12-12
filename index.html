@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <link rel="stylesheet" type="text/css" href="style.css">
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" >
+    <title>Ước lượng thời điểm thức</title>
+  </head>
+  <body>
+    <header>
+      <h1>Ước lượng thời điểm thức</h1>
+    </header>
+    <main class="khung-chinh">
+      <div class="nen">
+        <div class="khung-nhap">
+          <div class="o-nhap">
+            <label for="H">Giờ:</label>
+            <input type="Number" id="H" value="21" min="0" max="23">
+          </div>
+          <div class="o-nhap">
+            <label for="M">Phút:</label>
+            <input type="Number" id="M" value="00" min="0" max="59">
+          </div>
+          <div class="o-nhap">
+            <label for="Chuki">Độ dài mỗi chu kì:</label>
+            <input type="Number" id="Chuki" value="90">
+          </div>
+          <div class="o-nhap">
+            <label for="Vaogiac">Thời gian vào giấc:</label>
+            <input type="Number" id="Vaogiac" value="0">
+          </div>
+          <div class="o-nhap to-nhat">
+            <label for="N">Số chu kì:</label>
+            <input type="Number" id="N" value="5">
+          </div>
+        </div>
+        <button class="kich-hoat" onclick="run()">(－ω－) zzZ</button>
+      </div>
+      <div class="canvas-cuon-doc">
+        <canvas id="list" width="600" height="300"></canvas>
+      </div>
+      <div class="canvas-cuon-doc-ngang">
+        <canvas id="bieu-do" width="600" height="300"></canvas>
+      </div>
+    </main> 
+    <canvas id="lop-phu-crt" aria-hidden="true"></canvas>
+    <script src="draw.js"></script>
+    <script src="solving.js"></script>
+  </body>
+  <footer>
+    <p>° Cuối trang<br>∆ Ước lượng thời điểm thức
+    </p>
+  </footer>
+</html>
+
+
+
+
+
+
+

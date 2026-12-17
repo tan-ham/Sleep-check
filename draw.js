@@ -109,7 +109,7 @@ function batTatCRT() {
   batCRT=!batCRT;
   if(batCRT){
     crtCanvas.classList.remove("tat-crt");
-    nutCRT.style.backgroundColor= "#16a34a";
+    nutCRT.style.backgroundColor= "#0284c7";
     cancelAnimationFrame(vachChay);
     veHieuUngCRT();
   }

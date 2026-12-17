@@ -85,7 +85,7 @@ function ve_bdo(x,y) {
   bdo.fillText(`•`,(bieu_do.width/2)+x,(bieu_do.height/2)+ y);
 }
 
-let batCRT= false;
+let batCRT= true;
 let vachChay = null;
 
 function veHieuUngCRT() {
@@ -120,6 +120,6 @@ function batTatCRT() {
   }
 }
 
-
+veHieuUngCRT();
 
 

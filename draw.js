@@ -85,7 +85,11 @@ function ve_bdo(x,y) {
   bdo.fillText(`•`,(bieu_do.width/2)+x,(bieu_do.height/2)+ y);
 }
 
+let batCRT= false;
+let vachChay = null;
+
 function veHieuUngCRT() {
+  if (!batCRT) return;
   crtCtx.clearRect(0, 0, crtCanvas.width, crtCanvas.height);
 
   const daiSang = crtCtx.createLinearGradient(0, vachQuetY - 40, 0, vachQuetY);
@@ -97,10 +101,24 @@ function veHieuUngCRT() {
 
   vachQuetY += tocdovachQuet;
   if (vachQuetY > crtCanvas.height + 40) vachQuetY = 0;
-requestAnimationFrame(veHieuUngCRT);
+  vachChay= requestAnimationFrame(veHieuUngCRT);
 }
-veHieuUngCRT(); 
 
+function batTatCRT() {
+  batCRT=!batCRT;
+  if(batCRT){
+    crtCanvas.classList.remove("tat-crt");
+    nutCRT.style.backgroundColor= "#16a34a";
+    cancelAnimationFrame(vachChay);
+    veHieuUngCRT();
+  }
+  else{
+    crtCanvas.classList.add("tat-crt");
+    nutCRT.style.backgroundColor= "#475569";
+    cancelAnimationFrame(vachChay);
+    crtCtx.clearRect(0,0,crtCanvas.width,crtCanvas.height);
+  }
+}
 
 
 

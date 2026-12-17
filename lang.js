@@ -53,7 +53,7 @@ function apDungNgonNgu(maNgonNgu) {
 function doiNgonNgu() {
   ngonnguhientai = (ngonnguhientai === "vn" ? "en" : "vn");
   apDungNgonNgu(ngonnguhientai);
-  Uocluong();
+  run();
 }
 
 window.addEventListener("DOMContentLoaded", () =>{

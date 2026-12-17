@@ -4,7 +4,7 @@ const WAIT_list = 32;
 const WAIT_bdo = 0;
 const waitAsed = 500
 const WAIT_loading = 100;
-const nut = document.querySelector(".kich-hoat");
+const nut = document.getElementById("nut-sleep");
 
 function run() {
   nut.disabled = true;

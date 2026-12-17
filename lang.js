@@ -2,6 +2,7 @@ const tuDien={
   vn: {
     tieude:"Ước Lượng Thời Điểm Thức",
     ngonngu:"🇻🇳 Tiếng Việt",
+    CRT:"Hiệu ứng sọc CRT",
     gio:"Giờ:",
     phut:"Phút:",
     chuki:"Độ dài mỗi chu kì ngủ:",
@@ -17,6 +18,7 @@ const tuDien={
   en: {
     tieude:"Wake-up Time Estimator",
     ngonngu:"🌐 English",
+    CRT:"CRT effect",
     gio:"Hour:",
     phut:"Minute:",
     chuki:"Sleep cycle duration:",

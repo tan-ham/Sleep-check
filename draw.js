@@ -6,6 +6,7 @@ var bdo     = bieu_do.getContext("2d");
 
 const crtCanvas = document.getElementById("lop-phu-crt");
 const crtCtx = crtCanvas.getContext("2d");
+const nutCRT = document.getElementById("nut-crt");
 
 crtCanvas.width = window.innerWidth;
 crtCanvas.height = window.innerHeight;

@@ -140,6 +140,10 @@ canvas{
   );
 }
 
+#lop-phu-crt.tat-crt {
+  display: none;
+} 
+
 
 @media (min-width: 1366px) {
   header{

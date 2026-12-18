@@ -1,4 +1,5 @@
 function run() {
+  dungLoading();
   nut.disabled = true;
   nut.innerText = "(￣ρ￣)..zzZZ";
   canvasing();

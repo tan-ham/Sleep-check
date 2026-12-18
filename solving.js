@@ -1,11 +1,3 @@
-const StartOy = 40;
-const StartOx = 20;
-const WAIT_list = 32;
-const WAIT_bdo = 0;
-const waitAsed = 500
-const WAIT_loading = 100;
-const nut = document.getElementById("nut-sleep");
-
 function run() {
   nut.disabled = true;
   nut.innerText = "(￣ρ￣)..zzZZ";
@@ -29,14 +21,7 @@ function run() {
     if(d===101){
       clearInterval(dem_bdo);
       font_ve_bdo();
-      let R = 30, goc = 0;
-      const loading_cout = setInterval(() => {
-        rad = (goc * Math.PI) / 180;
-        x = Math.sin(rad) * R;
-        y = Math.cos(rad) * R;
-        ve_bdo(x,y);
-        goc = (goc + 10) % 360;
-        },1000/ WAIT_loading);
+      batDauLoading();
     }
     else {
       loading_bdo(d);

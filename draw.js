@@ -2,11 +2,10 @@ const StartOy = 40;
 const StartOx = 20;
 const WAIT_list = 32;
 const WAIT_bdo = 0;
-const waitAsed = 500
-const WAIT_loading = 100;
+const waitAsed = 400
 let vachQuetY = 0; 
 const tocdovachQuet = 2; 
-const tocDoVongLoadingXoayTron = 360 * 6;
+const tocDoVongLoadingXoayTron = 360 * 3;
 const banKinhVongLoadingXoayTron = 30;
 
 const nut = document.getElementById("nut-sleep"); 

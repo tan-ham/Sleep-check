@@ -26,7 +26,7 @@ const tuDien={
     sochuki:"Cycle(s):",
     
     canva_chuki: "Cycle",
-    canva_tong: "Sum:",
+    canva_tong: "Sum up:",
     canva_gio: "h",
     canva_phut: "m",
     giaithich:"A normal sleep cycle lasts about 90 minutes. This website estimates optimal wake-up times at the end of each cycle, based on your bedtime."

@@ -1,3 +1,16 @@
+const StartOy = 40;
+const StartOx = 20;
+const WAIT_list = 32;
+const WAIT_bdo = 0;
+const waitAsed = 500
+const WAIT_loading = 100;
+let vachQuetY = 0; 
+const tocdovachQuet = 2; 
+const tocDoVongLoadingXoayTron = 360 * 6;
+const banKinhVongLoadingXoayTron = 30;
+
+const nut = document.getElementById("nut-sleep"); 
+
 var canvas = document.getElementById("list");
 var ctx    = canvas.getContext("2d");
 
@@ -10,9 +23,6 @@ const nutCRT = document.getElementById("nut-crt");
 
 crtCanvas.width = window.innerWidth;
 crtCanvas.height = window.innerHeight;
-
-let vachQuetY = 0; 
-const tocdovachQuet = 2;
 
 
 function xoa_ctx() {
@@ -86,6 +96,39 @@ function ve_bdo(x,y) {
   bdo.fillText(`•`,(bieu_do.width/2)+x,(bieu_do.height/2)+ y);
 }
 
+let idLoading = null;
+let goc = 0;
+let mocThoiGianCu = 0;
+
+function xoayLoading(thoiGianHienTai) {
+  if (!mocThoiGianCu) mocThoiGianCu = thoiGianHienTai;
+  const delta = (thoiGianHienTai - mocThoiGianCu) / 1000; // số giây giữa 2 khung hình
+  mocThoiGianCu = thoiGianHienTai;
+
+  const tocDo = tocDoVongLoadingXoayTron;
+  goc = (goc + tocDo * delta) % 360;
+
+  const banKinh = banKinhVongLoadingXoayTron;
+  const radian = (goc * Math.PI) / 180;
+  ve_bdo(Math.cos(radian) * banKinh, Math.sin(radian) * banKinh);
+
+  idLoading = requestAnimationFrame(xoayLoading);
+}
+
+function batDauLoading() {
+  dungLoading();
+  goc = 0;
+  mocThoiGianCu = 0;
+  idLoading = requestAnimationFrame(xoayLoading);
+}
+
+function dungLoading() {
+  cancelAnimationFrame(idLoading);
+  idLoading = null;
+  xoa_bdo();
+}
+ 
+
 let batCRT= true;
 let vachChay = null;
 
@@ -122,5 +165,3 @@ function batTatCRT() {
 }
 
 veHieuUngCRT();
-
-

@@ -47,7 +47,7 @@ function apDungNgonNgu(maNgonNgu) {
       the.textContent = tuDien[maNgonNgu][tuKhoa];
     }
   });
-  localStorage.getItem("ngonNguWeb",maNgonNgu);
+  localStorage.setItem("ngonNguWeb",maNgonNgu);
 }
 
 function doiNgonNgu() {
